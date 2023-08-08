@@ -8,47 +8,47 @@
 
 * ´cd´
 * Este comando entra em uma pasta.
-* cd nome_da_pasta
+* ´cd nome_da_pasta´
 
  SAIR
 
-* ~
+* ´~´
 * Este comando sai da pasta.
-* cd ~
+* ´cd ~´
 
  VOLTAR
 
-* ..
+* ´..´
 * Este comando volta pro arquivo anterior.
-* cd ..
+* ´cd ..´
 
 2. Criar pastas
 
-* mkdir
+* ´mkdir´
 * Este comando cria uma nova pasta.
-* mkdir nome_da_pasta
+* ´mkdir nome_da_pasta´
 
 3. Deletar pastas
 
-* rmdir
+* ´rmdir´
 * Este comando deleta uma pasta.
-* rmdir nome_da_pasta
+* ´rmdir nome_da_pasta´
 
 4. Exibir arquivos
 
-* cat
+* ´cat´
 * Este comando exibi arquivos.
-* cat nome_do_arquivo
+* ´cat nome_do_arquivo´
 
 5. Copiar arquivos
 
-* cp 
+* ´cp´
 * Este comando copia um arquivo.
-* cp origem destino
+* ´cp origem destino´
 
 6. Mover arquivos
 
-* mv
+*´mv´
 * Este comando move um arquivo.
-* mv origem destino
+* ´mv origem destino´
  
