@@ -6,7 +6,7 @@
 
  ENTRAR
 
-* `cd`
+* ´cd´
 * Este comando entra em uma pasta.
 * cd nome_da_pasta
 
